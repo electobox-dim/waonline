@@ -1,0 +1,5 @@
+FROM postgres:16-alpine
+
+EXPOSE 55432
+
+CMD ["postgres", "-p", "55432"]
